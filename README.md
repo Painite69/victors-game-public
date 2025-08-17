@@ -23,16 +23,16 @@ Montaser is an 11 year old boy who was unfortunate to be born and living in a wa
 
 ## 📸 Showcase
 ![Showcase on phone](images/phone/1.jpg)
-![Showcase on tablet](images/tablet/1.jpg)
 
 ## 🎥 Video showcase of the project
 [▶️ Watch on YouTube](https://www.youtube.com/shorts/efirdzwAL1g)
+
 
 ## 🔗 Check the Game
 👉 [Hi-Yume games Website](https://www.hiyume.games/VictorsGame)
 
 ## 🔗 Download on the App Store
-👉 [Hi-Yume games Website](https://apps.apple.com/us/app/victors-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D9%88%D9%86/id6741808446)
+👉 [iOS](https://apps.apple.com/us/app/victors-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D9%88%D9%86/id6741808446)
 
 ## 🔗 Get it on Google Play
-👉 [Hi-Yume games Website](https://play.google.com/store/apps/details?id=com.hiyume.victors&pli=1)
+👉 [Android](https://play.google.com/store/apps/details?id=com.hiyume.victors&pli=1)
