@@ -1,4 +1,4 @@
-# VictorsGame 🎮
+# Victors Game 🎮
 
 ![Logo](game_logo.png)
 
